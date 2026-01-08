@@ -1,16 +1,19 @@
 import MainSection from "@/components/main-section"
-import CapabilitiesSection from "@/components/capabilities-section"
 import VideoSection from "@/components/video-section"
+import CTASection from "@/components/capabilities-section"
+import CustomLabelInfo from "@/components/customlabelinfo"
+import Footer from "@/components/footer"
+
 
 export default function Home() {
   return (
     <main className="w-full">
       <MainSection />
       <VideoSection />
-      <div className="flex w-full justify-center py-12 md:py-16">
-        <div className="h-px w-300 bg-stone-200" />
-      </div>
-      <CapabilitiesSection />
+        <div className="h-px w-full bg-stone-200" />
+        <CustomLabelInfo />
+      <CTASection />
+      <Footer />
     </main>
   )
 }
